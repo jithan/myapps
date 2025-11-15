@@ -1,0 +1,7 @@
+react_headless.app:
+  path: '/react-app'
+  defaults:
+    _controller: '\Drupal\react_headless\Controller\ReactAppController::app'
+    _title: 'React App'
+  requirements:
+    _permission: 'access content'

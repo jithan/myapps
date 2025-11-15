@@ -1,0 +1,6 @@
+react_app:
+  js:
+    /themes/custom/react_headless/react_build/static/js/main.js: {}
+  css:
+    theme:
+      /themes/custom/react_headless/react_build/static/css/main.css: {}

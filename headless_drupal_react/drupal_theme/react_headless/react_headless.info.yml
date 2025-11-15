@@ -1,0 +1,7 @@
+name: React Headless
+type: theme
+base theme: stable9
+description: 'A headless theme that uses a React application as the front end.'
+core_version_requirement: ^10 || ^11
+libraries:
+  - react_headless/react_app
